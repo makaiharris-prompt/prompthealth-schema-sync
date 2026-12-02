@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.prompthealth.com/roles/patient#faq",
+  "url": "https://www.prompthealth.com/roles/patient",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can intake forms be sent to patients before their first visit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Intake forms are sent digitally to patients so they can fill it out on their own device prior to the visit. You can also automate surveys to go out at set intervals before visits, relieving your front office team from repetitive work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the dashboard show?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The dashboard pulls waitlist opportunities, underbooked cases, eligibility issues, unsigned documents, remits and their reconciliation status, and new patient inquiries into one view. Your team sees what needs attention and can act before it turns into lost visits or revenue."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I track where new patient inquiries come from?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Leads are captured from online booking, inbound faxes, secure messages, and manual entries, and each one shows its source. Your team can filter by source, payer, provider, referring provider, or priority. Conversion reporting breaks down converted and lost leads by source, so you can see which referral channels are worth your time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can copays be collected automatically at check-in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Prompt Kiosk shows patients their copay and any outstanding balance when they check in, so they can pay on the spot. That means fewer follow-up calls and overdue invoices for your team."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Prompt automatically verify insurance and track authorizations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prompt automatically flags missing or expired coverage, so your team doesn’t have to re-check every patient by hand. Alerts tie eligibility issues to current or upcoming visits. Prompt also tracks scripts, authorizations, and annual visit limits for each case, so your team can act before a denial happens."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Prompt have a built-in fax system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Prompt integrates with a third-party online fax service, so your team can send and receive HIPAA-compliant faxes within the system."
+      }
+    }
+  ]
+}

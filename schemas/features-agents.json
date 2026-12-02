@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.prompthealth.com/features/agents#faq",
+  "url": "https://www.prompthealth.com/features/agents",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need to be on Prompt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The agents are built into Prompt, so there’s no add-on or extra login. New to Prompt? Book a demo and we’ll show you both."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this replace anyone on my team?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It takes the busywork off their plate so they can spend more time with patients."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who checks the agents’ work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your billing team reviews what the EOB agent flags. Anything the benefits agent can’t finish goes to a person, and for Prompt RCM clients, that’s our team. The Front Desk Agent hands off to a person when needed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I already pay Prompt to check benefits. Do I pay for the agent too?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It stays on your current RCM invoice."
+      }
+    }
+  ]
+}

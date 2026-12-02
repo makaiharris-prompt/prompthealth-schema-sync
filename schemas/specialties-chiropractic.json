@@ -6,34 +6,82 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is Prompt Health, and what does it do for a chiropractic practice specifically?",
+      "name": "Is Prompt built for chiropractic?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Prompt Health is an EHR and practice management system for chiropractic practices that runs your whole practice, billing included, on one seamless platform. For chiropractors specifically, it keeps your schedule full, automates admin work, and supports the patient experience with online scheduling, digital check-in, and easy payments. Prompt also gives you a team of DCs who act as an extension of your team to help your practice grow."
+        "text": "Yes. Many features were designed with chiropractors in mind. You can book decompression tables, shockwave machines, and rooms on the same schedule as your chiropractors, so equipment never gets double-booked. And a single visit can include both insured and cash services, with each charge billed to the right payer. Prompt also supports physical, occupational, and speech therapy if your clinic is multidisciplinary."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Prompt Health use a third-party clearinghouse?",
+      "name": "Does Prompt pick the adjustment code for me?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, clearinghouse connectivity is built into Prompt rather than something you set up separately, and clearinghouse costs are included in your plan rather than billed as an add-on. Your onboarding includes clearinghouse transfer with EDI and ERA enrollments. The specific clearinghouse used can be confirmed for your setup during a demo."
+        "text": "Yes, automatically. As you document, Prompt counts the spinal regions adjusted and suggests the right code, from 98940 to 98943, or S8990 for maintenance care. You review and confirm before it bills, or enter codes manually."
       }
     },
     {
       "@type": "Question",
-      "name": "What reporting capabilities does Prompt have for metrics and data analysis specific to a chiropractic practice?",
+      "name": "Does Sidekick listen to the visit, or do I have to dictate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We bring your key metrics into one place so you can make data-driven decisions. For your chiropractic practice, our reports include underbooked patients, provider capacity utilization, units billed / claim, cancellation rate, visits per discharge, top referring providers, and more. We also give you a dashboard that surfaces waitlist opportunities, eligibility issues, unsigned documents, and more."
+        "text": "Either. Prompt’s AI uses ambient listening to draft your note automatically while you treat, or takes dictation if you prefer. It fills in each section of your SOAP note instead of producing one block of text, so you just review and sign."
       }
     },
     {
       "@type": "Question",
-      "name": "What does the transfer of patient notes from ChiroTouch to Prompt entail?",
+      "name": "Can I bill maintenance care?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your team downloads the required reports from ChiroTouch and provides them in the format your onboarding team specifies. From there, Prompt securely migrates that data into your new system. Your transition also includes clearinghouse transfer with Electronic Data Interchange (EDI) and Electronic Remittance Advice (ERA) enrollments. Which notes and fields come over, and in what form, depends on what ChiroTouch lets you export. Your onboarding team scopes those details with you up front, so there are no surprises at go-live."
+        "text": "Yes. Prompt offers S8990 on the chiropractic adjustment card when Dynamic CPT is turned off for that card and S8990 is on your facility’s charge master for the year of the visit. Your practice manager adds codes to the charge master."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I bill self-pay and insurance on the same visit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Each line at checkout routes to insurance, self-pay, or do not bill. Self-pay rates come from your charge master and land on the patient’s balance automatically, so a cash service and an insured adjustment can sit on the same visit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I keep separate cases for personal injury and workers’ comp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A patient can carry several cases at once in Prompt, so an auto, workers’ compensation, or personal injury episode stays separate from active or maintenance care, each with its own timeline and billing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a separate clearinghouse fee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Prompt includes the clearinghouse in your plan, with no second login and no separate bill. Claims submit and post inside Prompt, and onboarding covers the clearinghouse transfer along with EDI and ERA enrollments."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I schedule equipment and rooms, not just providers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Prompt lets you set up decompression tables, shockwave machines, exam rooms, and tools as bookable resources with their own hours and default costs. A resource can be attached to a provider’s visit or booked on its own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can each chiropractor document their own way?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Each chiropractor can choose how they document, whether that’s letting Prompt’s AI draft the note, working from saved templates, or charting directly on adjustment cards. Our team recommends the workflows that produce the fastest, most compliant notes, so everyone can work efficiently without changing how they practice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the AI make clinical decisions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Prompt’s AI drafts documentation and surfaces coding and compliance guidance. You review and sign every note, and Dynamic CPT suggestions are yours to confirm or override before anything bills."
       }
     }
   ]
